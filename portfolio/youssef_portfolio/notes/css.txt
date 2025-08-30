@@ -1,0 +1,1239 @@
+<!-- <details>
+            <summary>Programming</summary>
+            <ul>
+                <li>Python</li>
+                <li>CPP</li>
+                <li>PHP</li>
+            </ul>
+        </details> -->
+
+لو عايز تخلي العنصر في النص
+.target{
+background-color: #DDDD;
+padding: 40px;
+margin: 30px;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin-right: 25%;
+    margin-left: 25%;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+}
+___________________________________________________________________
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+    border-width: 10px 20px;
+    border-color: red yellow blue;
+    border-style: solid double;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+    border-width: 10px;
+    border-color: red;
+    border-style: solid;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+    border: red 10px solid;
+}
+
+.target{
+    background-color: #DDDD;
+    padding: 10px;
+    width: 70%;
+    margin: auto;
+    border-right: #e70000dd dotted 5px;
+    border-top: #22cc77dd solid 15px;
+    border-left: #e70000dd solid 50px;
+    border-bottom: #e70000dd dotted 10px;
+}
+
+
+HTML
+<div class="element_1">element</div>
+<div class="element_2">element</div>
+<div class="element_3">element</div>
+<hr>
+<span class="Div-1">Div</span>
+<span class="Div-2">Div</span>
+<span class="Div-3">Div</span>
+___________________________________________________________________
+
+Css
+
+div{
+    background-color: #eee;
+    padding: 15px;   
+    margin: 15px;
+    width: 250px;
+    height: 20px;
+}
+span{
+    background-color: #eee;
+    padding: 15px;   
+    margin: 15px;
+    width: 250px;
+    height: 20px;
+    display: inline-block;    
+}
+___________________________________________________________________
+
+Grouping Multiple Selectors
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        .one,
+.two,
+.three,
+.four,
+.p1,
+.p2{
+    padding: 15px;
+    margin: 10px;
+    background-color: #EEE;
+}
+.one{
+    color: red;
+    border-bottom: red solid 5px;
+}
+.two{
+    color: rgb(0, 255, 128);
+    border-bottom: rgb(0, 255, 157) solid 5px;
+}
+.three{
+    color: rgb(0, 0, 0);
+    border-bottom: rgb(0, 0, 0) solid 5px;
+}
+.four{
+    color: rgb(0, 4, 255);
+    border-bottom: rgb(25, 0, 255) solid 5px;
+}
+    </style>
+</head>
+<body>
+    <div class="one">one</div>
+    <div class="two">two</div>
+    <div class="three">three</div>
+    <div class="four">four</div>
+    <p class="p1">this is paragraph</p>
+    <p class="p2">this is paragraph</p>
+</body>
+</html>
+___________________________________________________________________
+                           Nesting
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div p{
+    background-color: #0000FF;
+}
+    </style>
+</head>
+<body>
+    <div>
+        <h2>Book</h2>
+        <p>paragraph inside div</p>
+    </div>
+    <p>paragraph outside div</p>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div .app{
+    background-color: #0000FF;
+}
+    </style>
+</head>
+<body>
+    <div>
+        <h2>Book</h2>
+        <p class="app">paragraph inside div</p>
+    </div>
+    <p class="app">paragraph outside div</p>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+        <style>
+    .a .app{
+    background-color: #0000FF;
+}
+        </style>
+</head>
+<body>
+    <div class="t">
+        <h2>Book</h2>
+        <p class="app">paragraph inside div</p>
+    </div>
+    <div class="a">
+        <p class="app">paragraph outside div</p>
+    </div>
+</body>
+</html>
+___________________________________________________________________
+                           width & height
+width(min-width max-width)
+height(min-height/max-height)
+
+<div>Youssef Abdallah</div>
+    <hr>
+    <div>Youssef Abdallah Mohamed</div>
+    <hr>
+    <div>Youssef Abdallah Mohamed Abdallah Youssef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed AbdallahYoussef Abdallah Mohamed Abdallah</div>
+
+div{
+    background-color: red;
+    display: inline-block;
+    max-width: 400px;
+    min-width: 400px;
+    min-height: 200px;
+    max-height: 200px;
+}
+_____________________________________________________________________________
+                          Over Flow
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    
+    overflow: hidden;
+    overflow: scroll;
+    overflow: visible;
+    overflow: auto;
+    overflow-x  overflow-y
+    </style>
+</head>
+<body>
+    <div>https://google.comsdsefsdaaaaaaaa
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis, rerum repellendus! Nihil eaque perspiciatis ut quod expedita delectus nulla vitae aspernatur 
+    tempora similique architecto beatae eligendi mollitia deserunt, atque quas!</div>
+</body>
+</html>
+___________________________________________________________________
+                                         text
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    background-color: #f9f9f9;
+    text-align: center;
+    direction: rtl;
+}
+    </style>
+</head>
+<body>
+    <div>و عليكم السلام .</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    background-color: #f9f9f9;
+    text-align: center;
+    direction: ltr;
+}
+.pop{
+    vertical-align: middle;
+    vertical-align: top;
+    vertical-align: bottom;
+}
+    </style>
+</head>
+<body>
+    <div>I'm Software <img src="OIP.webp" alt="" class="pop">Engineer</div>
+</body>
+</html>
+___________________________________________________________________
+                                        decoration
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    background-color: #f9f9f9;
+    text-decoration: line-through;
+    text-decoration: underline;
+    text-decoration: overline;
+}
+    </style>
+</head>
+<body>
+    <div>I'm Software Engineer</div>
+</body>
+</html>
+___________________________________________________________________
+                                        decoration
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    a{
+    color: black;
+    background-color: pink;
+    text-decoration: none;
+    padding: 5px 10px;
+    border: pink 10px solid;
+    border-radius: 10px;
+    display: inline-block;
+}
+    </style>
+</head>
+<body>
+     <a href="#Google">Google</a>
+</body>
+</html>
+___________________________________________________________________
+                                        transformation
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    background-color: #f9f9f9;
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+}
+    </style>
+</head>
+<body>
+    <div>i'm software engineer</div>
+</body>
+</html>
+___________________________________________________________________
+                                    Text - Spacing
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    background-color: #f9f9f9;
+    letter-spacing: 3px; و بتقبل بالسالب
+    text-indent: 10px;   و بتقبل بالسالب 
+}
+    </style>
+</head>
+<body>
+    <div>i'm software eng.</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    background-color: #f9f9f9;
+    line-height: 1.6;
+}
+    </style>
+</head>
+<body>
+    <div>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum sed error doloribus praesentium. Unde neque blanditiis odio earum voluptates numquam qui fugiat et nulla velit aperiam, ab expedita. Rerum, dolorum.Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum sed error doloribus praesentium. Unde neque blanditiis odio earum voluptates numquam qui fugiat et nulla velit aperiam, ab expedita. Rerum, dolorum.Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum sed error doloribus praesentium. Unde neque blanditiis odio earum voluptates numquam qui fugiat et nulla velit aperiam, ab expedita. Rerum, dolorum.Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum sed error doloribus praesentium. Unde neque blanditiis odio earum voluptates numquam qui fugiat et nulla velit aperiam, ab expedita. Rerum, dolorum.Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum sed error doloribus praesentium. Unde neque blanditiis odio earum voluptates numquam qui fugiat et nulla velit aperiam, ab expedita. Rerum, dolorum.</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    background-color: #f9f9f9;
+    width: 300px;
+    white-space: nowrap;
+    white-space: normal;
+}
+    </style>
+</head>
+<body>
+    <div>i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.i'm software eng.</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    background-color: #f9f9f9;
+    width: 300px;
+    word-break: break-all;
+    word-break: break-word;
+}
+    </style>
+</head>
+<body>
+    <div>https://www.youtube.com/watch?v=Hphs2vBjmQshttps://www.youtube.com/watch?v=Hphs2vBjmQshttps://www.youtube.com/watch?v=Hphs2vBjmQs</div>
+</body>
+</html>
+___________________________________________________________________
+                        Text - Overflow And Use Cases
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    background-color: #eee;
+    width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+div:hover{
+    overflow: visible;
+}
+    </style>
+</head>
+<body>
+    <div title="welcome">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliqua</div>
+</body>
+</html>
+___________________________________________________________________
+                            Inheritance
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    background-color: #ddccea;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    border: rgb(0, 143, 187) 10px solid;
+}
+div p{
+    border: inherit
+}
+    </style>
+</head>
+<body>
+    <div>
+        <h3>CSS</h3>
+        <p>Cascade style sheeting</p>
+    </div>
+</body>
+</html>
+___________________________________________________________________
+                            font family
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="stylesheet" href="master.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+<title>CSS</title>
+<style>
+    div{
+    background-color: #eee;
+    padding: 15px;
+    margin: 10px;
+}
+.with-ser{
+    font-family: serif;
+}
+.san-ser{
+    font-family: sans-serif;
+}
+.Times{
+    font-family: 'Times New Roman', Times, serif;
+}
+.cairo{
+    font-family: "Cairo", sans-serif;
+}
+</style>
+</head>
+<body>
+ <div class="with-ser">Hi gues</div>
+ <div class="san-ser">Hi gues</div>
+ <div class="Times">Hi gues</div>
+ <div class="cairo">Hi gues</div>
+</body>
+</html>
+___________________________________________________________________
+                    Typography - Font Size And CSS Units
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+    div{
+    text-transform: capitalize;
+    font-size: 5vw;
+    font-size: 3em;
+    font-size: 5rem;
+    font-size: 23px;
+}
+    </style>
+</head>
+<body>
+    <div>i'm devoloper</div>
+</body>
+</html>
+___________________________________________________________________
+                            font-style
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    font-style: oblique;
+    font-style: italic;
+}
+    </style>
+</head>
+<body>
+    <div>i'm devoloper.</div>
+</body>
+</html>
+___________________________________________________________________
+                            font-variant
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    font-variant: small-caps;
+}
+    </style>
+</head>
+<body>
+    <div>i'm devoloper.</div>
+    <p>i'm devoloper.</p>
+</body>
+</html>
+___________________________________________________________________
+                        font-weight
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+    font-weight: 700;
+}
+    </style>
+</head>
+<body>
+    <div>i'm devoloper.</div>
+</body>
+</html>
+___________________________________________________________________
+                            Mouse Cursor
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        a{
+    color: black;
+    text-decoration: none;
+    cursor:default;
+}
+button{
+    background-color: transparent;
+    font-weight: bold;
+    border: none;
+    color: #ff0000;
+}
+p{
+    cursor:grab;
+}
+    </style>
+</head>
+<body>
+    <a href="#" >Google</a>
+    <span>Test</span>
+    <button>Click</button>
+    <hr>
+    <p>Test P</p>
+    <p>Test P</p>
+    <p>Test P</p>
+</body>
+</html>
+___________________________________________________________________
+                                float & clear
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+.parent{
+    background-color: #ff0000;
+    padding: 10px;
+    overflow: hidden;
+}
+.parent div{
+    background-color: #eee;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    width: 25%;
+    float: left;
+}
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div>Product one</div>
+        <div>Product two</div>
+        <div>Product three</div>
+        <div>Product four</div>
+    </div>
+    <p>Testing float</p>
+</body>
+</html>
+___________________________________________________________________
+                    Mastering The CSS Calculation
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        body{margin: 0;}
+div{
+    background-color: #eee;
+    padding: 10px 0px;
+    text-align: center;
+    width: calc(95%/4);
+     /*95% / 4=23.75%  */
+    float: left;
+    margin-left: 1%;
+}
+/* contact width: 100%
+5 spaces 1%*5 => 5% from contact width
+95% available space
+4 elements the width is: 95% / 4  */
+    </style>
+</head>
+<body>
+    <div>product one</div>
+    <div>product two</div>
+    <div>product three</div>
+    <div>product four</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        body{margin: 0;}
+div{
+    background-color: #eee;
+    padding: 10px 0px;
+    text-align: center;
+    width: calc(94%/5);
+     /*94% / 5=18.8%  */
+    float: left;
+    margin-left: 1%;
+}
+/* contact width: 100%
+6 spaces 1%*6 => 6% from contact width
+94% available space
+5 elements the width is: 94% / 5  */
+    </style>
+</head>
+<body>
+    <div>product one</div>
+    <div>product two</div>
+    <div>product three</div>
+    <div>product four</div>
+    <div>product five</div>
+</body>
+</html>
+___________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        body{margin: 0;}
+div{
+    background-color: #eee;
+    padding: 10px 0px;
+    text-align: center;
+    width: calc((100%-60px) /5);
+     /*94% / 5=18.8%  */
+    float: left;
+    margin-left: 10px;
+}
+/* contact width: 100%
+6 spaces 10px*6 => 60px from contact width
+100% available space
+5 elements the width is: (100%-60px)/ 5  */
+    </style>
+</head>
+<body>
+    <div>product one</div>
+    <div>product two</div>
+    <div>product three</div>
+    <div>product four</div>
+    <div>product five</div>
+</body>
+</html>
+___________________________________________________________________
+                                        opacity
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+.a{
+    background-color: rgb(255 0 0 / 9);
+}
+.b{
+    background-color: red;
+    opacity: 0.6;
+}
+
+    </style>
+</head>
+<body>
+    <div class="a">joo</div>
+    <div class="b">joo</div>
+</body>
+</html>
+___________________________________________________________________
+                                        Position Relative
+div{
+  width: 100px;
+  padding: 10px;
+}
+.one{
+  background-color: red;
+  position: relative;
+   top: 30px; 
+   bottom: 30px; 
+   right: 30px; 
+   left: 30px; 
+}
+.two{
+  background-color: #00ff00;
+}
+___________________________________________________________________
+                                        position absolute
+div{
+  width: 100px;
+  padding: 10px;
+}
+.one{
+  background-color: red;
+  position: absolute; 
+}
+.two{
+  background-color: #00ff00;
+  margin: 15px;
+  /* كل م ازود margin .one بينزل معاه */
+}
+___________________________________________________________________
+div{
+  width: 100px;
+  padding: 10px;
+}
+.one{
+  background-color: red;
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  right: 40px;
+  left: 40px;
+  right: 40px;
+}
+.two{
+  background-color: #00ff00;
+}
+_____________________________________________________________________________
+                                   جوا الاب element
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+        div{
+  width: 100px;
+  padding: 10px;
+}
+.one{
+  background-color: #0000ff;
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  right: 0;
+  left: 0;
+
+}
+.two{
+  background-color: #00ff00;
+}
+.parent{
+  width: 300px;
+  height: 500px;
+  background-color: #ff0000;
+  position: relative;
+}
+    </style>
+</head>
+<body>
+    <div class="two">two</div>
+    <div class="parent">
+        <div class="one">one</div>
+    </div>
+</body>
+</html>
+_____________________________________________________________________________
+                            sticky position
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="master.css">
+    <title>CSS</title>
+    <style>
+body{
+  min-height: 5000px;
+}
+div{
+  background-color: #ff0000;
+  color: black;
+  position: sticky;
+  right: 20px;
+}
+    </style>
+</head>
+<body>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<div>nav bar</div>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo eius tempore in minus sequi, voluptates provident quos totam, suscipit quasi asperiores vitae debitis perspiciatis ratione ea nam porro repudiandae maiores.</p>
+</body>
+</html>
+_____________________________________________________________________________
+                                    z-index
+body{
+  min-height: 5000px;
+}
+div{
+  padding: 10px;
+  width: 50px;
+  text-align: center;
+  position: absolute;
+}
+.one{
+  background-color: red;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+}
+.two{
+  background-color: blue;
+  top: 15px;
+  left: 15px;
+}
+.three{
+  background-color: green;
+}
+___________________________________________________________________
+                            list
+ul{
+    list-style-type:georgian;
+}
+li{
+    background-color: #eee;
+    margin: 10px;
+    list-style-position:inside;
+    list-style-position:outside;
+}
+___________________________________________________________________
+li{
+    background-color: #eee;
+    margin: 10px;
+    list-style:armenian inside url("OIP.webp");
+}
+_____________________________________________________________________________
+table{
+    width: 100%;
+    border-spacing: 5px;
+}
+table th{
+    padding: 15px;
+    border: blue 3px solid;
+}
+table thead th{
+    background-color: #ff43ab;
+    text-align: center;
+    border-color: aquamarine;
+}
+_____________________________________________________________________________
+                                    Pseudo Classes
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS</title>
+<link rel="stylesheet" href="master.css">
+<style>
+    .one{
+    background-color: red;
+    opacity: 0.5;
+    color: white;
+}
+.two{
+    background-color: #eee;
+    width: 100px;
+    height: 100px;
+}
+
+div:empty{
+    border: 10px red solid;
+    background-color: #00ff00;
+}
+a{
+    color: blue;
+    text-decoration: none;
+}
+a:hover{
+    color: #ff0000;
+}
+a:visited{
+    color: green;
+    opacity: 0.4;
+}
+.ch:checked +label{
+    color: red;
+}
+.in{
+    border: 2px black solid;
+}
+.in:focus{
+    border-color:red;
+    outline: none;
+}
+
+:empty{
+    border: 10px red solid;
+}
+
+.ch:hover +label{
+    color: red;
+}
+
+.ch +label{
+    color: red;
+}
+
+.ch:checked+label{
+    display: none;
+}
+</style>
+</head>
+<body>
+  <div class="one">Normal element</div>
+  <hr>
+  <div class="two"></div>
+  <hr>
+  <a href="https://google.com">link 1</a>
+  <a href="https://facebook.com">link 2</a>
+  <a href="https://youtube.com">link 3</a>
+  <hr />
+  <form action="">
+    <div>
+        <input type="text" class="in">
+    </div>
+    <div>
+    <input type="checkbox" id="C" class="ch" checked>
+    <label for="C">Testing check</label>
+    </div>
+  </form>
+</body>
+</html>
+_____________________________________________________________________________
+/* pseudo element */
+.one::first-line{
+    background-color: blue;
+    font-family: sans-serif;
+}
+.two::first-letter{
+    background-color: red;
+    color: white;
+    font-size: 60px;
+}
+::selection{
+    background-color: green;
+    color: yellow;
+}
+_____________________________________________________________________________
+body{
+    margin-left: 50px;
+}
+.parent{
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.one{
+    background-color: #eee;
+    padding: 10px;
+    width: 600px;
+    float: left;
+    position: relative;
+}
+.user {
+  background: #eee;
+  width: 50px;
+  margin-right: 20px;
+  padding: 10px;
+  height: 55.5px;
+  float: left;
+  font-size: 40px;
+  text-align: center;
+}
+hr{
+    margin: 20px 0;
+}
+.one {
+  position: relative;
+}
+
+.one .pipene {
+    position: absolute;
+    width: 20px;
+    height: 100%;
+    top: 0;
+    right: 0;
+    background-color: #009688;
+}
+ /* .one{
+    border-right: green 20px solid;
+ } */
+ __________________________________________________________________________________________________________
+                                            Pseudo Elements
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS</title>
+<link rel="stylesheet" href="master.css">
+<style>
+    .one{
+    background-color: #eee;
+    text-align: center;
+    float: left;
+    width: 650px;
+    font-size: 20px;
+    position: relative;
+}
+.user{
+    background-color: #eee;
+    width: 50px;
+    float: left;
+    text-align: center;
+    margin-right: 20px;
+    height: 25.5px;
+
+}
+.parent{
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.one::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 10px;
+    background-color: #009866;
+    height: 100%;
+}
+.one::before{
+    content: "";
+    position: absolute;
+    background-color: #eee;
+    width: 0;
+    height: 0;
+    left: -15px;
+    top: 15%;
+    border-color: transparent transparent transparent green;
+    border-width: 10px;
+    border-style: solid;
+    background-color: transparent;
+}
+</style>
+</head>
+<body>
+    <div class="parent">
+        <div class="user">0</div>
+        <div class="one">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ullam quam nisi molestias rem! Quasi, possimus accusantium! Sed, cumque. Ex at minus dignissimos in reprehenderit nam excepturi nihil, facilis nesciunt.
+        </div>
+    </div>
+    <div class="parent">
+        <div class="user">A</div>
+        <div class="one">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ullam quam nisi molestias rem! Quasi, possimus accusantium! Sed, cumque. Ex at minus dignissimos in reprehenderit nam excepturi nihil, facilis nesciunt.
+        </div>
+    </div>
+    <div class="parent">
+        <div class="user">E</div>
+        <div class="one">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque ullam quam nisi molestias rem! Quasi, possimus accusantium! Sed, cumque. Ex at minus dignissimos in reprehenderit nam excepturi nihil, facilis nesciunt.
+        </div>
+    </div>
+</body>
+</html>
+_____________________________________________________________________________
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS</title>
+<link rel="stylesheet" href="master.css">
+<style>
+    .a{
+    background-color: transparent;
+    position: relative;
+    top: 50px;
+    left: 70px;
+    border-color: transparent transparent transparent #12acdf;
+    border-width: 8px;
+    border-style: solid;
+}
+.b{
+    background-color: #eee;
+    padding: 20px auto;
+    width: 600px;
+    border-right: solid 8px #12acdf;
+    position: relative;
+    left: 100px;
+}
+</style>
+</head>
+<body>
+    <p class="a"></p>
+    <div class="b">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum excepturi maxime labore iste amet est voluptate nam praesentium omnis ea corporis debitis, ab et? Tempore doloremque cum repudiandae ad quis!</div>
+    <p class="a"></p>
+    <div class="b">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum excepturi maxime labore iste amet est voluptate nam praesentium omnis ea corporis debitis, ab et? Tempore doloremque cum repudiandae ad quis!</div>
+</body>
+</html>
+_____________________________________________________________________________

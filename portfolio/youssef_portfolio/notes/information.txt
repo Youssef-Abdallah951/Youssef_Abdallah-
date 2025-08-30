@@ -1,0 +1,48 @@
+.div1{
+    visibility: hidden;
+    بتحجز مكان في السطر بس بتبقي مخفية
+}
+
+Syntax>= text-shadow: H-shadow V-shadow Blur Color
+div{
+    background-color:#f9f9f9;
+    text-shadow: 3px 0px 10px red;
+}
+
+css units
+px
+em => Time
+rem => Root Time
+vw => viewport width
+percentage
+___________________________________________________________________
+1 em= 1 Times
+2 em= 2 Times
+
+1em= 16px ❌
+1vw=9px ✅
+defult font size for web page is 16px ✅
+__________________
+Position
+Static => Default value
+Relative
+Absolute
+Fixed
+Sticky
+___________________________________________________________________
+Z-index
+لما احدد رقم في و الاعلي بيطلع اعلي بغض النظر عن ترتيب html
+و مش هيشتغل من غير position
+__________________
+list
+list style 
+بتقبل فيه تلات حاجات 
+list-style-type
+list-style-position
+list-style-image
+___________________________________________________________________
+pseudo Classes
+بحط : واحد
+
+pseudo element
+بحط :: واحد
